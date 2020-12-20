@@ -40,6 +40,12 @@ Echo – Deal AOE sound damage in an area of 3 blocks (10% * level chance)
 	- Whispering Spear
 
 
+Enigma Resonator – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
+
+	- Moon Dagger
+	- Soul Fist
+
+
 Exploding – Enemy explodes upon death causing damage to enemies around user (20% chance)
 
 	- Cursed Axe
@@ -74,6 +80,11 @@ Jungle’s Poison – Applies poison to target (30% chance)
 Leeching – Heal an amount relative to max health of enemy upon their death
 
 	- Heartstealer
+
+
+Looting – Same functionality as the vanilla Looting
+
+	- Fortune Spear
 
 
 Poison Cloud – Summons a poison cloud around target (30% chance, user immune to poison)
@@ -125,6 +136,11 @@ Swirling – Hit all enemies in a 1.5 block radius around the user (10% * level 
 	- Shear Dagger
 
 	- Broadsword
+
+
+Tempo Theft – Steal the speed from your enemy, applying slow to them and speed to yourself
+
+	- Nocturnal Bow
 
 
 Thundering – Summon the power of Þórr and crash lightning on enemies in a 5 * level block radius around the target causing extra lightning damage
