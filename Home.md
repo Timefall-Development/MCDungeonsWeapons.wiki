@@ -35,9 +35,9 @@ Critical Hit – Deal critical hit without jumping (completely random chance)
 	- Master’s Katana
 
 
-Echo – Deal AOE sound damage in an area of 3 blocks (10% * level chance)
+Echo – Deal AOE sound damage in an area of 3 blocks (I = 25% / II = 40% / III = 55%)
 
-	- Whispering Spear
+	- Whispering Spear (10%)
 
 
 Enigma Resonator – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
@@ -58,13 +58,18 @@ Fire Aspect – Same functionality as Vanilla Fire Aspect
 	- Firebrand
 
 
-Freezing – Slows enemies and gives mining fatigue (30% chance)
+Freezing – Slows enemies and gives mining fatigue (I = 40% / II = 50% / III = 60%)
 
-	- Fangs of Frost
+	- Fangs of Frost (30%)
 
-	- Frost Scythe
+	- Frost Scythe (30%)
 
-	- Freezing Foil
+	- Freezing Foil (30%)
+
+
+Fuse Shot – Arrow explodes on impact (I = 35% / II = 50% / III = 65%)
+
+	- Exploding Crossbow (20%)
 
 
 Gravity – Pull in and toss enemies about, distance relative to level (30% chance)
@@ -104,14 +109,14 @@ Rampaging – Chance to gain stacking haste on kill (10% chance)
 	- Dancer’s Sword
 
 
-Ricochet – Arrow will bounce about from target to target (May not work with AP as not innate)
+Ricochet – Arrow will bounce about from target to target
 
 	- None
 
 
-Shockwave – Deals explosive damage in area of 3 blocks (10% * level chance)
+Shockwave – Deals explosive damage in area of 3 blocks (I = 25% / II = 40% / III = 55%)
 
-	- Whirlwind
+	- Whirlwind (10%)
 
 
 Smiting – Deals AOE damage to Undead in an area of 3 blocks (100% chance)
@@ -126,16 +131,16 @@ Soul Siphon – Extra experience from a kill (10% chance)
 	- Eternal Dagger
 
 
-Stunning – Nearly stops target and causes nausea (20% * level chance)
+Stunning – Nearly stops target and causes nausea (I = 35% / II = 50% / III = 65%)
 
-	- Highland Axe
+	- Highland Axe (20%)
 
 
-Swirling – Hit all enemies in a 1.5 block radius around the user (10% * level chance)
+Swirling – Hit all enemies in a 1.5 block radius around the user (I = 25% / II = 40% / III = 55%)
 
-	- Shear Dagger
+	- Shear Dagger (10%)
 
-	- Broadsword
+	- Broadsword (10%)
 
 
 Tempo Theft – Steal the speed from your enemy, applying slow to them and speed to yourself
