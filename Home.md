@@ -43,6 +43,7 @@ Echo – Deal AOE sound damage in an area of 3 blocks (I = 25% / II = 40% / III 
 Enigma Resonator (temporarily disabled) – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
 
 	- Moon Dagger
+
 	- Soul Fist
 
 
