@@ -2,7 +2,7 @@ Welcome to the MCDungeonsWeapons wiki!
 
 This mess is a placeholder for what will become a proper wiki; but I wanted to make sure that the information is available.
 
-Below are the enchants that are added and what they are innately on.
+Below are the enchants that are added and what they are innately on. All innate enchantments are level I.
 
 Anima Conduit – Heal relative to the amount of experience from a kill (You should not gain any levels unless you are full health; it will reset your level to heal you)
 
@@ -40,7 +40,7 @@ Echo – Deal AOE sound damage in an area of 3 blocks (I = 25% / II = 40% / III 
 	- Whispering Spear (10%)
 
 
-Enigma Resonator – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
+Enigma Resonator (temporarily disabled) – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
 
 	- Moon Dagger
 	- Soul Fist
@@ -60,21 +60,34 @@ Fire Aspect – Same functionality as Vanilla Fire Aspect
 
 Freezing – Slows enemies and gives mining fatigue (I = 40% / II = 50% / III = 60%)
 
-	- Fangs of Frost (30%)
+	- Fangs of Frost
 
-	- Frost Scythe (30%)
+	- Frost Scythe
 
-	- Freezing Foil (30%)
+	- Freezing Foil
+
+	- Chill Gale Knife
+
+	- Frost Slayer
 
 
 Fuse Shot – Arrow explodes on impact (I = 35% / II = 50% / III = 65%)
 
-	- Exploding Crossbow (20%)
+	- Exploding Crossbow
 
 
 Gravity – Pull in and toss enemies about, distance relative to level (30% chance)
 
 	- Hammer of Gravity
+
+	- Imploding Crossbow
+
+
+Growing - Deal extra damage based on distance
+
+	- Bonebow
+
+	- Baby Crossbow
 
 
 Jungle’s Poison – Applies poison to target (30% chance)
@@ -87,9 +100,19 @@ Leeching – Heal an amount relative to max health of enemy upon their death
 	- Heartstealer
 
 
-Looting – Same functionality as the vanilla Looting
+Looting – Vanilla Looting
 
 	- Fortune Spear
+
+
+Multishot - Vanilla Multishot
+
+	- Bow of Lost Souls
+
+
+Piercing - Vanilla Piercing
+
+	- The Slicer
 
 
 Poison Cloud – Summons a poison cloud around target (30% chance, user immune to poison)
@@ -98,25 +121,63 @@ Poison Cloud – Summons a poison cloud around target (30% chance, user immune t
 
 	- Nightmare’s Bite
 
+	- The Green Menace
+
+
+Power - Vanilla Power
+
+	- Master's Bow
+
+	- Elite Power Bow
+
+
+Prospector - Chance to gain emeralds on kills
+
+	- The Last Laugh (Gold)
+
+	- The Last Laugh (Silver)
+
+
+Punch - Vanilla Punch
+
+	- Doom Crossbow
+
 
 Radiance – Summons a healing cloud around target (target should not heal unless an ally) (20% chance)
 
 	- Sun’s Grace
+
+Radiance Shot - Summons a healing cloud around target of ranged attack (20% chance)
+
+	- Sabrewing
+
+	- Love Spell Bow
 
 
 Rampaging – Chance to gain stacking haste on kill (10% chance)
 
 	- Dancer’s Sword
 
+	- Maulers
+
+
+Replenish - Infinity's little brother, you have a chance to recover an arrow upon firing (I = 10% / II = 17% / III = 24% chance)
+
+	- Hunter's Promise
+
 
 Ricochet – Arrow will bounce about from target to target
 
-	- None
+	- Lightning Harp Crossbow
+
+	- Slayer
+
+	- Echo of the Valley
 
 
 Shockwave – Deals explosive damage in area of 3 blocks (I = 25% / II = 40% / III = 55%)
 
-	- Whirlwind (10%)
+	- Whirlwind
 
 
 Smiting – Deals AOE damage to Undead in an area of 3 blocks (100% chance)
@@ -133,14 +194,14 @@ Soul Siphon – Extra experience from a kill (10% chance)
 
 Stunning – Nearly stops target and causes nausea (I = 35% / II = 50% / III = 65%)
 
-	- Highland Axe (20%)
+	- Highland Axe
 
 
 Swirling – Hit all enemies in a 1.5 block radius around the user (I = 25% / II = 40% / III = 55%)
 
-	- Shear Dagger (10%)
+	- Shear Dagger
 
-	- Broadsword (10%)
+	- Broadsword
 
 
 Tempo Theft – Steal the speed from your enemy, applying slow to them and speed to yourself
