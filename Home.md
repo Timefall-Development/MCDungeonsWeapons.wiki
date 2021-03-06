@@ -37,10 +37,10 @@ Critical Hit – Deal critical hit without jumping (completely random chance)
 
 Echo – Deal AOE sound damage in an area of 3 blocks (I = 25% / II = 40% / III = 55%)
 
-	- Whispering Spear (10%)
+	- Whispering Spear
 
 
-Enigma Resonator (temporarily disabled) – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
+Enigma Resonator – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
 
 	- Moon Dagger
 
@@ -91,6 +91,11 @@ Growing - Deal extra damage based on distance
 	- Baby Crossbow
 
 
+Illager's Bane - Attacks do extra damage to Illagers
+
+	- Bone Cudgel
+
+
 Jungle’s Poison – Applies poison to target (30% chance)
 
 	- Vine Whip
@@ -104,11 +109,6 @@ Leeching – Heal an amount relative to max health of enemy upon their death
 Looting – Vanilla Looting
 
 	- Fortune Spear
-
-
-Multishot - Vanilla Multishot
-
-	- Bow of Lost Souls
 
 
 Piercing - Vanilla Piercing
@@ -174,6 +174,11 @@ Ricochet – Arrow will bounce about from target to target
 	- Slayer
 
 	- Echo of the Valley
+
+
+Rushdown – Chance to get speed effect on a kill
+
+	- Resolute Tempest Knife
 
 
 Shockwave – Deals explosive damage in area of 3 blocks (I = 25% / II = 40% / III = 55%)
