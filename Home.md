@@ -14,6 +14,11 @@ Busy Bee – Summon a bee companion to fight alongside you
 	- Beestinger
 
 
+Chain Reaction - A chance to fire extra projectiles from a target hit with an arrow.
+
+	- Firebolt Thrower
+
+
 Chains – Pull Enemies together and slow them down (20% chance)
 
 	- Flail
