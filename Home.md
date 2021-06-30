@@ -45,11 +45,15 @@ Echo – Deal AOE sound damage in an area of 3 blocks (I = 25% / II = 40% / III 
 	- Whispering Spear
 
 
-Enigma Resonator – Deals damage relative to the amount of XP that the user has (chance also relative to XP held)
+Enigma Resonator – Deals damage relative to the number of levels that the user has
 
 	- Moon Dagger
 
 	- Soul Fist
+
+	- Sponge Striker
+
+	- Feral Soul Crossbow
 
 
 Exploding – Enemy explodes upon death causing damage to enemies around user (20% chance)
@@ -77,9 +81,11 @@ Freezing – Slows enemies and gives mining fatigue (I = 40% / II = 50% / III = 
 	- Frost Slayer
 
 
-Fuse Shot – Arrow explodes on impact (I = 35% / II = 50% / III = 65%)
+Fuse Shot – Arrow has a chance to explode on impact (I = 35% / II = 50% / III = 65%)
 
 	- Exploding Crossbow
+
+	- Red Snake
 
 
 Gravity – Pull in and toss enemies about, distance relative to level (30% chance)
@@ -87,6 +93,10 @@ Gravity – Pull in and toss enemies about, distance relative to level (30% chan
 	- Hammer of Gravity
 
 	- Imploding Crossbow
+
+	- Voidcaller
+
+	- Encrusted Anchor
 
 
 Growing - Deal extra damage based on distance
@@ -101,11 +111,6 @@ Illager's Bane - Attacks do extra damage to Illagers
 	- Bone Cudgel
 
 
-Jungle’s Poison – Applies poison to target (30% chance)
-
-	- Vine Whip
-
-
 Leeching – Heal an amount relative to max health of enemy upon their death
 
 	- Heartstealer
@@ -116,9 +121,18 @@ Looting – Vanilla Looting
 	- Fortune Spear
 
 
+Multishot - Shoot two arrows at once expending only one
+
+	- Bow of Lost Souls
+
+
 Piercing - Vanilla Piercing
 
 	- The Slicer
+
+	- Nautical Crossbow
+
+	- Pride of the Piglins
 
 
 Poison Cloud – Summons a poison cloud around target (30% chance, user immune to poison)
@@ -128,6 +142,13 @@ Poison Cloud – Summons a poison cloud around target (30% chance, user immune t
 	- Nightmare’s Bite
 
 	- The Green Menace
+
+
+Poisoning – Applies poison to target (30% chance)
+
+	- Encrusted Anchor
+
+	- Vine Whip
 
 
 Power - Vanilla Power
@@ -152,6 +173,7 @@ Punch - Vanilla Punch
 Radiance – Summons a healing cloud around target (target should not heal unless an ally) (20% chance)
 
 	- Sun’s Grace
+
 
 Radiance Shot - Summons a healing cloud around target of ranged attack (20% chance)
 
@@ -218,6 +240,8 @@ Swirling – Hit all enemies in a 1.5 block radius around the user (I = 25% / II
 Tempo Theft – Steal the speed from your enemy, applying slow to them and speed to yourself
 
 	- Nocturnal Bow
+
+	- Shivering Bow
 
 
 Thundering – Summon the power of Þórr and crash lightning on enemies in a 5 * level block radius around the target causing extra lightning damage
