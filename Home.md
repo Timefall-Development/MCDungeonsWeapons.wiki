@@ -9,6 +9,13 @@ Anima Conduit – Heal relative to the amount of experience from a kill (You sho
 	- None
 
 
+Bonus Shot – Fires an extra bolt towards a secondary target
+
+	- Butterfly Crossbow
+
+	- Auto Crossbow
+
+
 Busy Bee – Summon a bee companion to fight alongside you
 
 	- Beestinger
@@ -24,6 +31,11 @@ Chains – Pull Enemies together and slow them down (20% chance)
 	- Flail
 
 	- Jailor’s Scythe
+
+
+Charge – Chance to receive the speed effect whilst attacking an enemy (10% chance)
+
+	- None
 
 
 Committed – Deal damage relative to the health of your enemy (20% chance)
