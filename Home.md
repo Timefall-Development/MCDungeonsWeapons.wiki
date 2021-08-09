@@ -118,6 +118,11 @@ Growing - Deal extra damage based on distance
 	- Baby Crossbow
 
 
+Hunter's Companion - Increases the strength of tamed wolves by 1.5x
+
+	- Hunter's Promise
+
+
 Illager's Bane - Attacks do extra damage to Illagers
 
 	- Bone Cudgel
@@ -199,6 +204,16 @@ Rampaging – Chance to gain stacking haste on kill (10% chance)
 	- Dancer’s Sword
 
 	- Maulers
+
+
+Refreshment - Refills empty bottles as health potions upon kill with melee weapon
+
+	- None
+
+
+Refreshment Shot - Refills empty bottles as health potions upon kill with ranged weapon
+
+	- None
 
 
 Replenish - Infinity's little brother, you have a chance to recover an arrow upon firing (I = 10% / II = 17% / III = 24% chance)
