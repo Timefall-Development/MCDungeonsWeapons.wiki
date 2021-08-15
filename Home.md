@@ -4,16 +4,27 @@ This mess is a placeholder for what will become a proper wiki; but I wanted to m
 
 Below are the enchants that are added and what they are innately on. All innate enchantments are level I.
 
+Ambush - Deal extra damage whilst sneaking and invisible. Damage bonus is relative to level.
+
+	- Backstabber
+
+	- Swift Striker
+
+
 Anima Conduit – Heal relative to the amount of experience from a kill (You should not gain any levels unless you are full health; it will reset your level to heal you)
 
 	- None
 
 
-Bonus Shot – Fires an extra bolt towards a secondary target
+Bonus Shot – Fires an extra projectile towards a secondary target
 
 	- Butterfly Crossbow
 
 	- Auto Crossbow
+
+	- Haunted Bow
+
+	- Twin Bow
 
 
 Busy Bee – Summon a bee companion to fight alongside you
@@ -44,6 +55,8 @@ Committed – Deal damage relative to the health of your enemy (20% chance)
 
 	- Growing Staff
 
+	- Resolute Tempest Knife
+
 
 Critical Hit – Deal critical hit without jumping (completely random chance)
 
@@ -66,6 +79,8 @@ Enigma Resonator – Deals damage relative to the number of levels that the user
 	- Sponge Striker
 
 	- Feral Soul Crossbow
+
+	- Soul Hunter Crossbow
 
 
 Exploding – Enemy explodes upon death causing damage to enemies around user (20% chance)
@@ -98,6 +113,8 @@ Fuse Shot – Arrow has a chance to explode on impact (I = 35% / II = 50% / III 
 	- Exploding Crossbow
 
 	- Red Snake
+
+	- Call of the Void
 
 
 Gravity – Pull in and toss enemies about, distance relative to level (30% chance)
@@ -132,15 +149,28 @@ Leeching – Heal an amount relative to max health of enemy upon their death
 
 	- Heartstealer
 
+	- The Beginning
+
+
+Levitation Shot - Fire a shot that gives the levitation status effect much like a shulker bullet
+
+	- None
+
 
 Looting – Vanilla Looting
 
 	- Fortune Spear
 
 
-Multishot - Shoot two arrows at once expending only one
+Multishot - Shoot multiple arrow, expending only one
 
 	- Bow of Lost Souls
+
+	- Harp Crossbow
+
+	- Scatter Crossbow
+
+	- Lightning Harp Crossbow
 
 
 Piercing - Vanilla Piercing
@@ -229,6 +259,8 @@ Ricochet – Arrow will bounce about from target to target
 
 	- Echo of the Valley
 
+	- Bubble Burster
+
 
 Rushdown – Chance to get speed effect on a kill
 
@@ -274,6 +306,20 @@ Tempo Theft – Steal the speed from your enemy, applying slow to them and speed
 Thundering – Summon the power of Þórr and crash lightning on enemies in a 5 * level block radius around the target causing extra lightning damage
 
 	- Stormlander
+
+
+Void Shot - Deal multiplicative damage based on level of enchantment (I = 2x, II = 3x, III = 4x)
+
+	- Void Bow
+
+	- Call of the Void
+
+
+Void Strike - Deal multiplicative damage based on level of enchantment (I = 2x, II = 4x, III = 6x)
+
+	- Void Touched Blade
+
+	- The End
 
 
 Weakening – Spawns a cloud of weakness around the target (30% chance)
