@@ -135,6 +135,11 @@ Growing - Deal extra damage based on distance
 	- Baby Crossbow
 
 
+Guarding Strike - Gain resistance status effect for killing mobs. The effect lasts for 1 + (1 * level) seconds.
+
+	- None
+
+
 Hunter's Companion - Increases the strength of tamed wolves by 1.5x
 
 	- Hunter's Promise
