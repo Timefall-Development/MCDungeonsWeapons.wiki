@@ -297,6 +297,8 @@ Smiting – Deals AOE damage to Undead in an area of 3 blocks (100% chance)
 
 	- Dark Katana
 
+	- Cackling Broom
+
 
 Soul Siphon – Extra experience from a kill (10% chance)
 
