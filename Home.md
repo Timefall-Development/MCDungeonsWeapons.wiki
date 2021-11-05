@@ -49,6 +49,11 @@ Charge – Chance to receive the speed effect whilst attacking an enemy (10% cha
 	- None
 
 
+Cobweb Shot - Places a cobweb wherever your arrow lands.
+
+	- Web Bow
+
+
 Committed – Deal damage relative to the health of your enemy (20% chance)
 
 	- Truthseeker
@@ -106,6 +111,8 @@ Freezing – Slows enemies and gives mining fatigue (I = 40% / II = 50% / III = 
 	- Chill Gale Knife
 
 	- Frost Slayer
+
+	- Skull Scythe
 
 
 Fuse Shot – Arrow has a chance to explode on impact (I = 35% / II = 50% / III = 65%)
@@ -178,6 +185,11 @@ Multishot - Shoot multiple arrow, expending only one
 	- Lightning Harp Crossbow
 
 
+Phantom's Mark - Sets glowing on the target relative to the level of the enchantment.
+
+	- Phantom Bow
+
+
 Piercing - Vanilla Piercing
 
 	- The Slicer
@@ -208,6 +220,8 @@ Power - Vanilla Power
 	- Master's Bow
 
 	- Elite Power Bow
+
+	- Phantom Bow
 
 
 Prospector - Chance to gain emeralds on kills
