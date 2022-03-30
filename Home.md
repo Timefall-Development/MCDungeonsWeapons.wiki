@@ -255,12 +255,7 @@ Rampaging – Chance to gain stacking haste on kill (10% chance)
 	- Maulers
 
 
-Refreshment - Refills empty bottles as health potions upon kill with melee weapon
-
-	- None
-
-
-Refreshment Shot - Refills empty bottles as health potions upon kill with ranged weapon
+Refreshment - Refills empty bottles (must be in individual stacks of one) as health potions upon kill with melee weapon
 
 	- None
 
