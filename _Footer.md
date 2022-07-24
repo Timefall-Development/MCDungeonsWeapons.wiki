@@ -1,1 +1,1 @@
-Contributed by pizzaspren
+Enchantment Descriptions Page Contributed by pizzaspren
