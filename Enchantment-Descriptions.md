@@ -233,15 +233,6 @@ Attacks do extra damage to Illagers.
 `Damage`
 </details>
 
-## Jungle Poison ⚔
-Applies Poison to the target for 1 minute.
-
-**Poison strength**: `1/2/3` 
-
-<details>
-<summary>Incompatibility</summary>
-</details>
-
 ## Leeching ⚔
 Heals the user for a percentage of the enemy's max health on kill.
 
@@ -286,6 +277,17 @@ Summons a poison cloud around the target that doesn't affect the user.
 
 `Chains, Echo, Exploding, Gravity, Poison Cloud, Shockwave, Smiting, Swirling, Thundering, Weakening`
 </details>
+
+
+## Poisoning ⚔
+Applies Poison to the target for 1 minute.
+
+**Poison strength**: `1/2/3` 
+
+<details>
+<summary>Incompatibility</summary>
+</details>
+
 
 ## Prospector ⚔
 Gives 1 emerald on monster kills.
