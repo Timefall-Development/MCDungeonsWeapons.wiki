@@ -280,7 +280,7 @@ Summons a poison cloud around the target that doesn't affect the user.
 
 
 ## Poisoning ⚔
-Applies Poison to the target for 1 minute.
+Applies Poison to the target for 3 seconds.
 
 **Poison strength**: `1/2/3` 
 
