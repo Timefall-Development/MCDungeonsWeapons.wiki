@@ -275,7 +275,7 @@ Summons a poison cloud around the target that doesn't affect the user.
 <details>
 <summary>Incompatibility</summary>
 
-`Chains, Echo, Exploding, Gravity, Poison Cloud, Shockwave, Smiting, Swirling, Thundering, Weakening`
+`Chains, Echo, Exploding, Gravity, Levitation Shot, Shockwave, Smiting, Swirling, Thundering, Weakening`
 </details>
 
 
