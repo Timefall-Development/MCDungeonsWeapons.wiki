@@ -1,3 +1,12 @@
+## Accelerate 🏹
+Increases attack speed for each consecutive shot. Resets three seconds after the attack.
+
+<details>
+<summary>Incompatibility</summary>
+
+`Multishot, Overcharge`
+</details>
+
 ## Ambush ⚔
 Deals extra damage whilst sneaking and invisible.
 
@@ -23,7 +32,6 @@ When the player is at full health the player receives the remaining experience i
 `Soul Siphon, Soul Devourer`
 </details>
 
-
 ## Bonus Shot 🏹
 Fires an arrow towards the nearest entity in sight within `20` blocks.
 
@@ -35,6 +43,10 @@ Fires an arrow towards the nearest entity in sight within `20` blocks.
 `Multishot`
 </details>
 
+## Burst Bowstring 🏹
+Shoots nearby mobs when you jump, costing one arrow per jump per level. Projectiles deal 40% of an arrow's damage.
+
+**Damage**: `40%` of the original projectile.
 
 ## Chain Reaction 🏹
 Fires `4` extra arrows from the position of the enemy hit. The new arrows have the same properties as the original arrow.
@@ -46,7 +58,6 @@ Fires `4` extra arrows from the position of the enemy hit. The new arrows have t
 
 `Infinity`
 </details>
-
 
 ## Chains ⚔
 Pulls enemies together and slows them down.
@@ -64,7 +75,6 @@ Pulls enemies together and slows them down.
 
 `Ambush, Committed, Critical Hit, Enigma Resonator, VoidShot, VoidStrike`
 </details>
-
 
 ## Charge ⚔🏹
 Gives the Speed 4 effect whilst attacking an enemy.
@@ -112,6 +122,30 @@ Deals a critical hit without jumping.
 <summary>Incompatibility</summary>
 
 `Chains, Echo, Exploding, Gravity, Poison Cloud, Shockwave, Smiting, Swirling, Thundering, Weakening`
+
+`Ambush, Committed, Critical Hit, Enigma Resonator, VoidShot, VoidStrike`
+</details>
+
+## Dipping Poison 🏹
+Gives 8 poisoned arrows upon drinking a health potion.
+
+<details>
+<summary>Incompatibility</summary>
+
+`Infinity, Replenish`
+</details>
+
+## Dynamo ⚔🏹
+Increases the damage of your next attack after jumping. This effect can stack up to 20 times.
+
+<details>
+<summary>Damage formula</summary>
+
+`Dynamo Status Effect Level * (((Dynamo Enchantment Level - 1) * 0.25 + 1) * 0.1)`
+</details>
+
+<details>
+<summary>Incompatibility</summary>
 
 `Ambush, Committed, Critical Hit, Enigma Resonator, VoidShot, VoidStrike`
 </details>
@@ -255,15 +289,33 @@ Applies Levitation to the target.
 `Chains, Echo, Exploding, Gravity, Poison Cloud, Shockwave, Smiting, Swirling, Thundering, Weakening`
 </details>
 
+## Overcharge 🏹
+Continue to hold the ranged attack button to double, triple, or quadruple charge a bow, increasing its damage each time. The number of overcharges that can be made is determined by the level of Overcharge.
+
+**Damage**: `200/300/400%`
+
+<details>
+<summary>Incompatibility</summary>
+
+`Accelerate, Power, Punch`
+</details>
+
 ## Multishot 🏹
 Same as vanilla Minecraft, also enabled for bows.
 
+## Pain Cycle ⚔
+Attacking drains your life to grant one stack of Pain Cycle. At 5 stacks, your pain is channeled into your next attack.
+
+<details>
+<summary>Incompatibility</summary>
+
+`Ambush, Committed, Critical Hit, Enigma Resonator, VoidShot, VoidStrike, Fuse Shot`
+</details>
 
 ## Phantom's Mark 🏹
 Applies Glowing to the target.
 
 **Duration**: `5/10/15` seconds
-
 
 ## Poison Cloud ⚔🏹
 Summons a poison cloud around the target that doesn't affect the user.
@@ -278,7 +330,6 @@ Summons a poison cloud around the target that doesn't affect the user.
 `Chains, Echo, Exploding, Gravity, Levitation Shot, Shockwave, Smiting, Swirling, Thundering, Weakening`
 </details>
 
-
 ## Poisoning ⚔
 Applies Poison to the target for 3 seconds.
 
@@ -288,12 +339,10 @@ Applies Poison to the target for 3 seconds.
 <summary>Incompatibility</summary>
 </details>
 
-
 ## Prospector ⚔
 Gives 1 emerald on monster kills.
 
 **Chance**: `5/10/15%`
-
 
 ## Radiance ⚔🏹
 Summons a regeneration cloud around the target that only affects allies.
@@ -315,12 +364,10 @@ Grants Haste 2 on kill.
 
 **Chance**: `10%`
 
-
 ## Refreshment ⚔🏹
 Refills empty bottles as health potions on kill.
 
 **Amount**: Up to `1/2/3` bottles, as long as there are enough empty slots.
-
 
 ## Replenish 🏹
 Can recover an arrow upon firing.
@@ -338,12 +385,27 @@ Bounces the arrow towards another target within 10 blocks after hitting an enemy
 
 **Damage**: `10/17/24%` of the original damage.
 
-
 ## Rushdown ⚔
 Grants Speed 2 on kill.
 
 **Duration**: `5/10/15` seconds
 
+## Shadow Barb (Unique to the Veiled Crossbow)
+Firing from a crossbow will not break Shadow Form (see Shadow Shot).
+
+## Shadow Shot (Unique to the Veiled Crossbow and Shadow Crossbow)
+A chance to grant player Shadow Form (Invisibility) on a kill.
+
+## Shared Pain (Unique to the Starless Night)
+If a player overkills* a mob, the leftover damage will be dealt to a nearby mob, if present.
+
+*"Overkilling" is defined as dealing more damage that the mob has health. Therefore, if a mob has 2 health left, and the player deals 5 damage, 3 of that damage will be applied to a nearby mob (5 - 2 = 3)
+
+<details>
+<summary>Incompatibility</summary>
+
+`Ambush, Committed, Critical Hit, Enigma Resonator, VoidShot, VoidStrike`
+</details>
 
 ## Shockwave ⚔
 Deals 25% of the original damage as explosion damage in an area of 3 blocks centered around the target.
@@ -403,7 +465,6 @@ Applies Slowness 10 and Nausea to the target for 1 minute.
 
 **Chance**: `35/50/65%`
 
-
 ## Swirling ⚔
 Deals 50% of the original damage in an area of 3 blocks centered around the user.
 
@@ -433,7 +494,7 @@ Steals the speed of the target, applying Slow to the target and granting Speed t
 </details>
 
 ## Thundering ⚔
-Deals 100% of the original damage as lightning damage in an area centered around the user.
+Deals 100% of the original damage as lightning damage in an area centered around the user. Thundering _can_ charge a creeper if the lightning hits it.
 
 **Distance**: `5/10/15` blocks
 
@@ -487,3 +548,8 @@ Summons a weakness cloud around the target that doesn't affect the user.
 
 `Chains, Echo, Exploding, Gravity, Poison Cloud, Shockwave, Smiting, Swirling, Thundering, Weakening`
 </details>
+
+## Wild Rage 🏹
+Hitting an enemy has a chance to send it into a rage, making it hostile towards everyone.
+
+**Chance**: `10/20/30%`
