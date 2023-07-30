@@ -1,7 +1,29 @@
-|\2. Enchantment Information |\4. Damage Type Information | Target Information |
-|=. Enchantment |=. Category |=. DAMAGE(Vanilla Damage Enchantments)|=. DAMAGEBOOST(Damage Enchantments from MCDW) |=. AOE(Area of Effect Enchantments from MCDW) |=. HEALING(Enchantments which recover health from MCDW) |=. Enchantment Target |
-| Ambush             | DamageBoost |           | Exclusive | Exclusive | | Melee  |
-| Anima Conduit      | Healing     |           |           |           | | Melee  |
-| Bane of Arthropods | Damage      | Exclusive | Exclusive | Exclusive | | Melee  |
-| Chains             | AOE         |           | Exclusive | Exclusive | | Melee  |
-| Cobweb Shot        | Ranged      |           |           | Exclusive | | Ranged |
+|\2. Enchantment Information |\4. General Exclusivity Information | Target Information |
+|=. __**Enchantment**__ |=. __**Category**__ |=. __**DAMAGE(Vanilla Damage Enchantments)**__|=. __**DAMAGEBOOST(Damage Enchantments from MCDW)**__ |=. __**AOE(Area of Effect Enchantments from MCDW)**__ |=. __**HEALING(Enchantments which recover health from MCDW)**__ |=. __**Enchant. Target**__ | __**Notes**__ |
+| Ambush             | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Anima Conduit      | Healing     |           |             |           |           | Melee  | Incompatible with Soul Siphon and Soul Devourer |
+| Bane of Arthropods | Damage      | Exclusive | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Chains             | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Cobweb Shot        | Ranged      |           |             | Exclusive |           | Ranged |                                                 |
+| Committed          | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Critical Hit       | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Dynamo             | DamageBoost |           | Exclusive   | Exclusive |           | Shared |                                                 |
+| Echo               | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Enigma Resonator   | DamageBoost | Exclusive | Exclusive   | Exclusive |           | Shared |                                                 |
+| Exploding          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Gravity            | AOE         |           | Exclusive   | Exclusive |           | Shared |                                                 |
+| Illager's Bane     | Null        | Exclusive |             |           |           | Melee  |                                                 |
+| Leeching           | Healing     |           |             |           | Exclusive | Melee  |                                                 |
+| Levitation Shot    | Ranged      |           |             | Exclusive |           | Melee  |                                                 |
+| Pain Cycle         | DamageBoost |           | Exclusive   |           |           | Melee  |                                                 |
+| Poison Cloud       | AOE         |           |             | Exclusive |           | Shared |                                                 |
+| Radiance           | AOE         |           |             | Exclusive | Exclusive | Shared |                                                 |
+| Sharpness          | Damage      | Exclusive |             |           |           | Melee  |                                                 |
+| Shockwave          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Smite              | Damage      | Exclusive |             |           |           | Melee  |                                                 |
+| Smiting            | AOE         | Exclusive | Exclusive   |           |           | Melee  |                                                 |
+| Swirling           | AOE         |           | Exclusive   |           |           | Melee  |                                                 |
+| Thundering         | AOE         |           | Exclusive   |           |           | Melee  |                                                 |
+| Void Shot          | DamageBoost |           | Exclusive   | Exclusive |           | Ranged |                                                 |
+| Void Strike        | DamageBoost | Exclusive | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Weakening          | AOE         |           |             | Exclusive |           | Melee  |                                                 |
