@@ -3,7 +3,7 @@
 | Accelerate         | Ranged      |           |             |           |           | Ranged | Incompatible with Multishot and Overcharge        |
 | Ambush             | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                   |
 | Anima Conduit      | Healing     |           |             |           |           | Melee  | Incompatible with Soul Siphon and Soul Devourer   |
-| Bane of Arthropods | Damage      | Exclusive | Exclusive   | Exclusive |           | Melee  |                                                   |
+| Bane of Arthropods | Damage      | Exclusive |             |           |           | Melee  | Incompatible with Smiting                         |
 | Bonus Shot         | Ranged      |           |             |           |           | Ranged | Incompatible with Multishot                       |
 | Burst Bowstring    | Ranged      |           |             | Exclusive |           | Ranged | Incompatible with Chain Reaction                  |
 | Chain Reaction     | Ranged      |           |             |           |           | Ranged | Incompatible with Infinity                        |
@@ -39,9 +39,9 @@
 | Rushdown           | Null        |           |             |           |           | Melee  |                                                   |
 | Shadow Barb        | Ranged      |           |             |           |           | Ranged | Unique to the Veiled Crossbow                     |
 | Shadow Barb        | Ranged      |           |             |           |           | Ranged | Unique to the Veiled and Shadow Crossbows         |
-| Sharpness          | Damage      | Exclusive |             |           |           | Melee  |                                                   |
+| Sharpness          | Damage      | Exclusive |             |           |           | Melee  | Incompatible with Smiting                         |
 | Shockwave          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                   |
-| Smite              | Damage      | Exclusive |             |           |           | Melee  |                                                   |
+| Smite              | Damage      | Exclusive |             |           |           | Melee  | Incompatible with Smiting                         |
 | Smiting            | AOE         | Exclusive | Exclusive   |           |           | Melee  |                                                   |
 | Soul Devourer      | Null        |           |             |           |           | Melee  | Incompatible with Anima Conduit and Soul Siphon   |
 | Soul Siphon        | Null        |           |             |           |           | Melee  | Incompatible with Anima Conduit and Soul Devourer |
