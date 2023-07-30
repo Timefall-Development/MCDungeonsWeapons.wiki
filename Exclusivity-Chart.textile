@@ -8,19 +8,28 @@
 | Burst Bowstring    | Ranged      |           |             | Exclusive |           | Ranged | Incompatible with Chain Reaction                |
 | Chain Reaction     | Ranged      |           |             |           |           | Ranged | Incompatible with Infinity                      |
 | Chains             | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Charge             | Ranged      |           |             |           |           | Ranged | Incompatible with Tempo Theft                   |
 | Cobweb Shot        | Ranged      |           |             | Exclusive |           | Ranged |                                                 |
 | Committed          | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
 | Critical Hit       | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Dipping Poison     | Ranged      |           |             |           |           | Ranged | Incompatible with Infinity and Replenish        |
 | Dynamo             | DamageBoost |           | Exclusive   | Exclusive |           | Shared |                                                 |
 | Echo               | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
 | Enigma Resonator   | DamageBoost | Exclusive | Exclusive   | Exclusive |           | Shared |                                                 |
 | Exploding          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Freezing           | Null        |           |             |           |           | Melee  | Incompatible with Fire Aspect                   |
+| Fuse Shot          | Ranged      |           |             |           |           | Ranged | Incompatible with Gravity                       |
 | Gravity            | AOE         |           | Exclusive   | Exclusive |           | Shared |                                                 |
+| Growing            | Ranged      |           |             |           |           | Ranged |                                                 |
+| Guarding Strike    | Null        |           |             |           |           | Melee  |                                                 |
 | Illager's Bane     | Null        | Exclusive |             |           |           | Melee  |                                                 |
 | Leeching           | Healing     |           |             |           | Exclusive | Melee  |                                                 |
-| Levitation Shot    | Ranged      |           |             | Exclusive |           | Melee  |                                                 |
+| Levitation Shot    | Ranged      |           |             | Exclusive |           | Ranged |                                                 |
+| Overcharge         | Ranged      |           |             |           |           | Ranged | Incompatible with Punch, Power and Accelerate   |
 | Pain Cycle         | DamageBoost |           | Exclusive   |           |           | Melee  |                                                 |
+| Phantom's Mark     | Null        |           |             |           |           | Ranged |                                                 |
 | Poison Cloud       | AOE         |           |             | Exclusive |           | Shared |                                                 |
+| Poisoning          | Null        |           |             |           |           | Melee  |                                                 |
 | Radiance           | AOE         |           |             | Exclusive | Exclusive | Shared |                                                 |
 | Sharpness          | Damage      | Exclusive |             |           |           | Melee  |                                                 |
 | Shockwave          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
