@@ -19,7 +19,7 @@
 | Exploding          | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                   |
 | Freezing           | Null        |           |             |           |           | Melee  | Incompatible with Fire Aspect                     |
 | Fuse Shot          | Ranged      |           |             |           |           | Ranged | Incompatible with Gravity                         |
-| Gravity            | AOE         |           | Exclusive   | Exclusive |           | Shared |                                                   |
+| Gravity            | AOE         |           | Exclusive   | Exclusive |           | Shared | Incompatible with Fuse Shot                       |
 | Growing            | Ranged      |           |             |           |           | Ranged |                                                   |
 | Guarding Strike    | Null        |           |             |           |           | Melee  |                                                   |
 | Illager's Bane     | Null        | Exclusive |             |           |           | Melee  |                                                   |
