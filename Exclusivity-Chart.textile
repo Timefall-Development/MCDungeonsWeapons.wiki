@@ -1,7 +1,7 @@
 |\2. Enchantment Information |\4. Damage Type Information | Target Information |
 |=. Enchantment |=. Category |=. DAMAGE(Vanilla Damage Enchantments)|=. DAMAGEBOOST(Damage Enchantments from MCDW) |=. AOE(Area of Effect Enchantments from MCDW) |=. HEALING(Enchantments which recover health from MCDW) |=. Enchantment Target |
-| Ambush | DamageBoost | | Exclusive | Exclusive | | Melee |
-| Ambush | DamageBoost | | Exclusive | Exclusive | | Melee |
-| Ambush | DamageBoost | | Exclusive | Exclusive | | Melee |
-| Ambush | DamageBoost | | Exclusive | Exclusive | | Melee |
-| Ambush | DamageBoost | | Exclusive | Exclusive | | Melee |
+| Ambush             | DamageBoost |           | Exclusive | Exclusive | | Melee  |
+| Anima Conduit      | Healing     |           |           |           | | Melee  |
+| Bane of Arthropods | Damage      | Exclusive | Exclusive | Exclusive | | Melee  |
+| Chains             | AOE         |           | Exclusive | Exclusive | | Melee  |
+| Cobweb Shot        | Ranged      |           |           | Exclusive | | Ranged |
