@@ -1,8 +1,12 @@
 |\2. Enchantment Information |\4. General Exclusivity Information | Target Information |
 |=. __**Enchantment**__ |=. __**Category**__ |=. __**DAMAGE(Vanilla Damage Enchantments)**__|=. __**DAMAGEBOOST(Damage Enchantments from MCDW)**__ |=. __**AOE(Area of Effect Enchantments from MCDW)**__ |=. __**HEALING(Enchantments which recover health from MCDW)**__ |=. __**Enchant. Target**__ | __**Notes**__ |
+| Accelerate         | Ranged      |           |             |           |           | Ranged | Incompatible with Multishot and Overcharge      |
 | Ambush             | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
 | Anima Conduit      | Healing     |           |             |           |           | Melee  | Incompatible with Soul Siphon and Soul Devourer |
 | Bane of Arthropods | Damage      | Exclusive | Exclusive   | Exclusive |           | Melee  |                                                 |
+| Bonus Shot         | Ranged      |           |             |           |           | Ranged | Incompatible with Multishot                     |
+| Burst Bowstring    | Ranged      |           |             | Exclusive |           | Ranged | Incompatible with Chain Reaction                |
+| Chain Reaction     | Ranged      |           |             |           |           | Ranged | Incompatible with Infinity                      |
 | Chains             | AOE         |           | Exclusive   | Exclusive |           | Melee  |                                                 |
 | Cobweb Shot        | Ranged      |           |             | Exclusive |           | Ranged |                                                 |
 | Committed          | DamageBoost |           | Exclusive   | Exclusive |           | Melee  |                                                 |
